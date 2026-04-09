@@ -1,0 +1,75 @@
+% This table requires the booktabs package: \usepackage{booktabs}
+% For colored rows (optional): \usepackage[table]{xcolor}
+
+\begin{table}[htbp]
+\centering
+\caption{\color{blue} Performance Comparison of All Models and Methods}
+\vspace{-4mm}
+\label{tab:performance_all}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+\textbf{Model} & \textbf{Method} & \textbf{Accuracy} & \textbf{FPR} & \textbf{FNR} \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{LLaMA 3.1 (70B)}} \\
+& Judge-Filtered (Deepseek R1) & \textbf{0.832} & 0.155 & 0.183 \\
+& Judge-Filtered (Llama3.1) & 0.817 & 0.175 & 0.192 \\
+& Structured Filtered-RAG & 0.800 & 0.308 & 0.094 \\
+& Simple Structured Claim & 0.730 & 0.365 & 0.154 \\
+& Zero-Shot            & 0.695 & 0.550 & 0.060 \\
+& RAG                  & 0.673 & 0.303 & 0.350 \\
+& Reranked RAG         & 0.665 & 0.200 & 0.470 \\
+& Chain-of-Thought     & 0.653 & 0.677 & 0.020 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{DeepSeek-R1 (32B)}} \\
+& Judge-Filtered (Llama3.1) & \textbf{0.817} & 0.190 & 0.173 \\
+& Structured Filtered-RAG & 0.800 & 0.250 & 0.151 \\
+& Judge-Filtered (Deepseek R1) & 0.779 & 0.211 & 0.233 \\
+& Zero-Shot            & 0.735 & 0.390 & 0.140 \\
+& Simple Structured Claim & 0.730 & 0.302 & 0.231 \\
+& Chain-of-Thought     & 0.660 & 0.600 & 0.080 \\
+& RAG                  & 0.655 & 0.260 & 0.430 \\
+& Reranked RAG         & 0.640 & 0.210 & 0.510 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Qwen3 (30B)}} \\
+& Structured Filtered-RAG & \textbf{0.800} & 0.115 & 0.283 \\
+& Judge-Filtered (Deepseek R1) & 0.779 & 0.113 & 0.350 \\
+& Zero-Shot            & 0.745 & 0.210 & 0.300 \\
+& Judge-Filtered (Llama3.1) & 0.739 & 0.222 & 0.308 \\
+& Chain-of-Thought     & 0.715 & 0.210 & 0.360 \\
+& Simple Structured Claim & 0.704 & 0.238 & 0.365 \\
+& Reranked RAG         & 0.655 & 0.120 & 0.570 \\
+& RAG                  & 0.628 & 0.263 & 0.480 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{LLaMA 3.1 (8B)}} \\
+& Judge-Filtered (Llama3.1) & \textbf{0.614} & 0.629 & 0.096 \\
+& Reranked RAG         & 0.613 & 0.606 & 0.170 \\
+& Zero-Shot            & 0.580 & 0.770 & 0.070 \\
+& Judge-Filtered (Deepseek R1) & 0.569 & 0.704 & 0.102 \\
+& Chain-of-Thought     & 0.545 & 0.867 & 0.050 \\
+& RAG                  & 0.533 & 0.740 & 0.192 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Qwen3 (8B)}} \\
+& Judge-Filtered (Deepseek R1) & \textbf{0.809} & 0.183 & 0.200 \\
+& Judge-Filtered (Llama3.1) & 0.791 & 0.206 & 0.212 \\
+& Zero-Shot            & 0.750 & 0.270 & 0.230 \\
+& Chain-of-Thought     & 0.705 & 0.400 & 0.190 \\
+& RAG                  & 0.705 & 0.370 & 0.220 \\
+& Reranked RAG         & 0.700 & 0.290 & 0.310 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Mistral (7B)}} \\
+& Judge-Filtered (Llama3.1) & \textbf{0.687} & 0.413 & 0.192 \\
+& RAG                  & 0.670 & 0.316 & 0.343 \\
+& Judge-Filtered (Deepseek R1) & 0.664 & 0.479 & 0.167 \\
+& Zero-Shot            & 0.660 & 0.590 & 0.090 \\
+& Reranked RAG         & 0.648 & 0.388 & 0.316 \\
+& Chain-of-Thought     & 0.615 & 0.690 & 0.063 \\
+
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item \textit{Note:} FPR = False Positive Rate; FNR = False Negative Rate. Best accuracy per model is shown in \textbf{bold}.
+\vspace{-9mm}
+\end{tablenotes}
+\end{table}

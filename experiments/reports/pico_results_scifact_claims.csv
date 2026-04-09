@@ -1,0 +1,1601 @@
+claim,Raw_Response,Population,Intervention_Exposure,Comparison,Outcome,Direction,Effect
+40mg/day dosage of folic acid and 2mg/day dosage of vitamin B12 does not affect chronic kidney disease (CKD) progression.,"{
+  ""P"": ""patients with chronic kidney disease"",
+  ""I"": ""40mg/day dosage of folic acid and 2mg/day dosage of vitamin B12"",
+  ""C"": ""Not specified"",
+  ""O"": ""progression of chronic kidney disease"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""does not affect progression of chronic kidney disease""
+}",patients with chronic kidney disease,40mg/day dosage of folic acid and 2mg/day dosage of vitamin B12,Not specified,progression of chronic kidney disease,no_change,does not affect progression of chronic kidney disease
+A breast cancer patient's capacity to metabolize tamoxifen influences treatment outcome.,"{
+  ""P"": ""breast cancer patient"",
+  ""I"": ""capacity to metabolize tamoxifen"",
+  ""C"": ""Not specified"",
+  ""O"": ""treatment outcome"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""influences treatment outcome""
+}",breast cancer patient,capacity to metabolize tamoxifen,Not specified,treatment outcome,unclear,influences treatment outcome
+A deficiency of folate increases blood levels of homocysteine.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""deficiency of folate"",
+  ""C"": ""Not specified"",
+  ""O"": ""blood levels of homocysteine"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases blood levels of homocysteine""
+}",Not specified,deficiency of folate,Not specified,blood levels of homocysteine,increase,increases blood levels of homocysteine
+A diminished ovarian reserve does not solely indicate infertility in an a priori non-infertile population.,"{
+  ""P"": ""an a priori non-infertile population"",
+  ""I"": ""diminished ovarian reserve"",
+  ""C"": ""Not specified"",
+  ""O"": ""infertility"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""does not solely indicate infertility""
+}",an a priori non-infertile population,diminished ovarian reserve,Not specified,infertility,no_change,does not solely indicate infertility
+A high microerythrocyte count protects against severe anemia in homozygous alpha (+)- thalassemia trait subjects.,"{
+  ""P"": ""homozygous alpha (+)- thalassemia trait subjects"",
+  ""I"": ""high microerythrocyte count"",
+  ""C"": ""Not specified"",
+  ""O"": ""protection against severe anemia"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""protects against severe anemia""
+}",homozygous alpha (+)- thalassemia trait subjects,high microerythrocyte count,Not specified,protection against severe anemia,increase,protects against severe anemia
+A mutation in HNF4A leads to an increased risk of developing diabetes by the age of 14 years.,"{
+  ""P"": ""individuals with a mutation in HNF4A"",
+  ""I"": ""mutation in HNF4A"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of developing diabetes by the age of 14 years"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases risk of developing diabetes""
+}",individuals with a mutation in HNF4A,mutation in HNF4A,Not specified,risk of developing diabetes by the age of 14 years,increase,increases risk of developing diabetes
+A single nucleotide variant the gene DGKK is strongly associated with increased risk of hypospadias.,"{
+  ""P"": ""individuals with a single nucleotide variant in the gene DGKK"",
+  ""I"": ""single nucleotide variant in the gene DGKK"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of hypospadias"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases risk of hypospadias""
+}",individuals with a single nucleotide variant in the gene DGKK,single nucleotide variant in the gene DGKK,Not specified,risk of hypospadias,increase,increases risk of hypospadias
+A strong bias in the phage genome locations where the spacers were derived has been observed in many CRISPR subtypes that confer the immunity to phage.,"{
+  ""P"": ""CRISPR subtypes that confer immunity to phage"",
+  ""I"": ""bias in the phage genome locations where spacers were derived"",
+  ""C"": ""Not specified"",
+  ""O"": ""observed in many CRISPR subtypes"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""has an association""
+}",CRISPR subtypes that confer immunity to phage,bias in the phage genome locations where spacers were derived,Not specified,observed in many CRISPR subtypes,association_only,has an association
+ALDH1 expression is associated with poorer prognosis for breast cancer primary tumors.,"{
+  ""P"": ""breast cancer primary tumors"",
+  ""I"": ""ALDH1 expression"",
+  ""C"": ""Not specified"",
+  ""O"": ""prognosis"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""associated with poorer prognosis""
+}",breast cancer primary tumors,ALDH1 expression,Not specified,prognosis,association_only,associated with poorer prognosis
+AMP-activated protein kinase (AMPK) activation reduces inflammation-related fibrosis in the lungs.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""AMP-activated protein kinase (AMPK) activation"",
+  ""C"": ""Not specified"",
+  ""O"": ""inflammation-related fibrosis"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces inflammation-related fibrosis""
+}",Not specified,AMP-activated protein kinase (AMPK) activation,Not specified,inflammation-related fibrosis,decrease,reduces inflammation-related fibrosis
+ART substantially reduces infectiveness of HIV-positive people.,"{
+  ""P"": ""HIV-positive people"",
+  ""I"": ""ART (Antiretroviral Therapy)"",
+  ""C"": ""Not specified"",
+  ""O"": ""infectiveness"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces infectiveness""
+}",HIV-positive people,ART (Antiretroviral Therapy),Not specified,infectiveness,decrease,reduces infectiveness
+Activated Cdk5 phosphorylates the ATM protein in response to DNA damage.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Activated Cdk5"",
+  ""C"": ""Not specified"",
+  ""O"": ""phosphorylates the ATM protein"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""phosphorylates the ATM protein in response to DNA damage""
+}",Not specified,Activated Cdk5,Not specified,phosphorylates the ATM protein,increase,phosphorylates the ATM protein in response to DNA damage
+Activated Cdk5 regulates DNA damage-induced neuronal death.,"{
+  ""P"": ""neuronal cells"",
+  ""I"": ""activated Cdk5"",
+  ""C"": ""Not specified"",
+  ""O"": ""neuronal death"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""regulates and potentially increases neuronal death""
+}",neuronal cells,activated Cdk5,Not specified,neuronal death,increase,regulates and potentially increases neuronal death
+Activation of the Rac1 homolog CED-10 kills viable cells in SRGP-1 mutant Caenorhabditis elegans.,"{
+  ""P"": ""viable cells in SRGP-1 mutant Caenorhabditis elegans"",
+  ""I"": ""activation of the Rac1 homolog CED-10"",
+  ""C"": ""Not specified"",
+  ""O"": ""cell viability"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""kills viable cells""
+}",viable cells in SRGP-1 mutant Caenorhabditis elegans,activation of the Rac1 homolog CED-10,Not specified,cell viability,decrease,kills viable cells
+Active Ly49Q induces neutrophil polarization.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Active Ly49Q"",
+  ""C"": ""Not specified"",
+  ""O"": ""neutrophil polarization"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""induces neutrophil polarization""
+}",Not specified,Active Ly49Q,Not specified,neutrophil polarization,increase,induces neutrophil polarization
+Active caspase-11 participate in regulating phagosome-lysosome fusion.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""active caspase-11"",
+  ""C"": ""Not specified"",
+  ""O"": ""phagosome-lysosome fusion"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""participate in regulating""
+}",Not specified,active caspase-11,Not specified,phagosome-lysosome fusion,unclear,participate in regulating
+Active caspase-11 protein promotes pyroptosis.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""active caspase-11 protein"",
+  ""C"": ""Not specified"",
+  ""O"": ""pyroptosis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""promotes pyroptosis""
+}",Not specified,active caspase-11 protein,Not specified,pyroptosis,increase,promotes pyroptosis
+Adult tissue-resident macrophages are seeded before birth.,"{
+  ""P"": ""adults"",
+  ""I"": ""tissue-resident macrophages"",
+  ""C"": ""Not specified"",
+  ""O"": ""seeding before birth"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""are seeded before birth""
+}",adults,tissue-resident macrophages,Not specified,seeding before birth,unclear,are seeded before birth
+Adult tissue-resident macrophages possess a self-renewing capacity.,"{
+  ""P"": ""adults"",
+  ""I"": ""tissue-resident macrophages"",
+  ""C"": ""Not specified"",
+  ""O"": ""self-renewing capacity"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""possesses self-renewing capacity""
+}",adults,tissue-resident macrophages,Not specified,self-renewing capacity,increase,possesses self-renewing capacity
+Aggravated inflammation is dependent on NLRP3 inflammasome activation.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""NLRP3 inflammasome activation"",
+  ""C"": ""Not specified"",
+  ""O"": ""aggravated inflammation"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""causes aggravated inflammation""
+}",Not specified,NLRP3 inflammasome activation,Not specified,aggravated inflammation,increase,causes aggravated inflammation
+Amitriptyline is an effective treatment for chronic tension-type headaches.,"{
+  ""P"": ""patients with chronic tension-type headaches"",
+  ""I"": ""amitriptyline"",
+  ""C"": ""Not specified"",
+  ""O"": ""effectiveness as a treatment"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""is an effective treatment""
+}",patients with chronic tension-type headaches,amitriptyline,Not specified,effectiveness as a treatment,increase,is an effective treatment
+An M2-like phenotype in brown adipose tissue macrophages is quickly induced by cold exposure.,"{
+  ""P"": ""brown adipose tissue macrophages"",
+  ""I"": ""cold exposure"",
+  ""C"": ""Not specified"",
+  ""O"": ""M2-like phenotype induction"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""induces M2-like phenotype""
+}",brown adipose tissue macrophages,cold exposure,Not specified,M2-like phenotype induction,increase,induces M2-like phenotype
+Anthrax spores remain deadly until affected areas are decontaminated.,"{
+  ""P"": ""affected areas"",
+  ""I"": ""anthrax spores"",
+  ""C"": ""decontaminated areas"",
+  ""O"": ""deadliness"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases deadliness""
+}",affected areas,anthrax spores,decontaminated areas,deadliness,decrease,decreases deadliness
+Antidepressants reduce the severity of migraines.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""antidepressants"",
+  ""C"": ""Not specified"",
+  ""O"": ""severity of migraines"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces severity of migraines""
+}",Not specified,antidepressants,Not specified,severity of migraines,decrease,reduces severity of migraines
+Antimicrobial agents are less effective due to the pressure of antimicrobial usage.,"{
+  ""P"": ""microorganisms"",
+  ""I"": ""antimicrobial usage"",
+  ""C"": ""Not specified"",
+  ""O"": ""effectiveness of antimicrobial agents"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases effectiveness of antimicrobial agents""
+}",microorganisms,antimicrobial usage,Not specified,effectiveness of antimicrobial agents,decrease,decreases effectiveness of antimicrobial agents
+Autologous transplantation of mesenchymal stem cells has better graft function than induction therapy with anti-interleukin-2 receptor antibodies.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""autologous transplantation of mesenchymal stem cells"",
+  ""C"": ""induction therapy with anti-interleukin-2 receptor antibodies"",
+  ""O"": ""graft function"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""has better graft function""
+}",Not specified,autologous transplantation of mesenchymal stem cells,induction therapy with anti-interleukin-2 receptor antibodies,graft function,increase,has better graft function
+B cells go though plasmablast differentiation and antibody production by continuous expression of EBI2.,"{
+  ""P"": ""B cells"",
+  ""I"": ""continuous expression of EBI2"",
+  ""C"": ""Not specified"",
+  ""O"": ""plasmablast differentiation and antibody production"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""promotes plasmablast differentiation and antibody production""
+}",B cells,continuous expression of EBI2,Not specified,plasmablast differentiation and antibody production,increase,promotes plasmablast differentiation and antibody production
+BCL-2 activation antagonizes the apoptotic effects of c-Myc.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""BCL-2 activation"",
+  ""C"": ""Not specified"",
+  ""O"": ""apoptotic effects of c-Myc"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""antagonizes apoptotic effects of c-Myc""
+}",Not specified,BCL-2 activation,Not specified,apoptotic effects of c-Myc,decrease,antagonizes apoptotic effects of c-Myc
+BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.,"{
+  ""P"": ""BRCA 1 mutation carriers"",
+  ""I"": ""location of mutation"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of breast and ovarian cancer"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""depends on location of mutation""
+}",BRCA 1 mutation carriers,location of mutation,Not specified,risk of breast and ovarian cancer,association_only,depends on location of mutation
+Bacterial meningitis can be diagnosed on the basis of positive cerebrospinal fluid (CSF) cultures.,"{
+  ""P"": ""patients with suspected bacterial meningitis"",
+  ""I"": ""positive cerebrospinal fluid (CSF) cultures"",
+  ""C"": ""negative cerebrospinal fluid (CSF) cultures"",
+  ""O"": ""diagnosis of bacterial meningitis"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""can be used for diagnosis""
+}",patients with suspected bacterial meningitis,positive cerebrospinal fluid (CSF) cultures,negative cerebrospinal fluid (CSF) cultures,diagnosis of bacterial meningitis,association_only,can be used for diagnosis
+Bariatric surgery increases rates of colorectal cancer.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""bariatric surgery"",
+  ""C"": ""Not specified"",
+  ""O"": ""rates of colorectal cancer"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases rates of colorectal cancer""
+}",Not specified,bariatric surgery,Not specified,rates of colorectal cancer,increase,increases rates of colorectal cancer
+Bariatric surgery increases rates of postmenopausal breast cancer.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""bariatric surgery"",
+  ""C"": ""Not specified"",
+  ""O"": ""rates of postmenopausal breast cancer"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases rates of postmenopausal breast cancer""
+}",Not specified,bariatric surgery,Not specified,rates of postmenopausal breast cancer,increase,increases rates of postmenopausal breast cancer
+Bariatric surgery leads to positive outcomes in mental health.,"{
+  ""P"": ""patients with obesity"",
+  ""I"": ""bariatric surgery"",
+  ""C"": ""Not specified"",
+  ""O"": ""positive outcomes in mental health"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""leads to positive outcomes in mental health""
+}",patients with obesity,bariatric surgery,Not specified,positive outcomes in mental health,increase,leads to positive outcomes in mental health
+Basophils promote disease development in patients with systemic lupus erythematosus (SLE).,"{
+  ""P"": ""patients with systemic lupus erythematosus (SLE)"",
+  ""I"": ""basophils"",
+  ""C"": ""Not specified"",
+  ""O"": ""disease development"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""promotes disease development""
+}",patients with systemic lupus erythematosus (SLE),basophils,Not specified,disease development,increase,promotes disease development
+Binding of p53 to enhancer regions (p53BERs) regulates the activity of p53 transcription and cell cycle arrest through the production of p53-dependent eRNAs.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""binding of p53 to enhancer regions (p53BERs)"",
+  ""C"": ""Not specified"",
+  ""O"": ""activity of p53 transcription and cell cycle arrest"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""regulates activity""
+}",Not specified,binding of p53 to enhancer regions (p53BERs),Not specified,activity of p53 transcription and cell cycle arrest,unclear,regulates activity
+Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 prevents TDP-43-induced neuronal loss.,"{
+  ""P"": ""neuronal cells"",
+  ""I"": ""blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6"",
+  ""C"": ""not blocking the interaction"",
+  ""O"": ""neuronal loss"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""prevents neuronal loss""
+}",neuronal cells,blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6,not blocking the interaction,neuronal loss,decrease,prevents neuronal loss
+Bone marrow cells don't contribute to adult macrophage compartments.,"{
+  ""P"": ""adults"",
+  ""I"": ""bone marrow cells"",
+  ""C"": ""Not specified"",
+  ""O"": ""contribution to adult macrophage compartments"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""do not contribute to adult macrophage compartments""
+}",adults,bone marrow cells,Not specified,contribution to adult macrophage compartments,decrease,do not contribute to adult macrophage compartments
+Broadly HIV-1 Neutralizing Antibodies (bnAb) 10EB have no affinity for phospholipids.,"{
+  ""P"": ""Broadly HIV-1 Neutralizing Antibodies (bnAb) 10EB"",
+  ""I"": ""affinity"",
+  ""C"": ""phospholipids"",
+  ""O"": ""not specified"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""has no affinity""
+}",Broadly HIV-1 Neutralizing Antibodies (bnAb) 10EB,affinity,phospholipids,not specified,no_change,has no affinity
+C2 works synergistically with A-769662 to activate dephosphorylated AMPK.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""C2"",
+  ""C"": ""A-769662"",
+  ""O"": ""activation of dephosphorylated AMPK"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""activates dephosphorylated AMPK""
+}",Not specified,C2,A-769662,activation of dephosphorylated AMPK,increase,activates dephosphorylated AMPK
+"CD28 initiates tonic signaling in conventional T cells, which causes an exhaustion phenotype and limited efficiency.","{
+  ""P"": ""conventional T cells"",
+  ""I"": ""CD28 initiation of tonic signaling"",
+  ""C"": ""Not specified"",
+  ""O"": ""exhaustion phenotype and limited efficiency"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""causes exhaustion phenotype and limited efficiency""
+}",conventional T cells,CD28 initiation of tonic signaling,Not specified,exhaustion phenotype and limited efficiency,increase,causes exhaustion phenotype and limited efficiency
+CD28 signals regulate trafficking of murine auto-reactive T cells into target tissues.,"{
+  ""P"": ""murine auto-reactive T cells"",
+  ""I"": ""CD28 signals"",
+  ""C"": ""Not specified"",
+  ""O"": ""trafficking into target tissues"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""regulate trafficking""
+}",murine auto-reactive T cells,CD28 signals,Not specified,trafficking into target tissues,unclear,regulate trafficking
+Ca2+ cycling controls whole-body energy homeostasis in beige fat.,"{
+  ""P"": ""beige fat"",
+  ""I"": ""Ca2+ cycling"",
+  ""C"": ""Not specified"",
+  ""O"": ""whole-body energy homeostasis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""controls whole-body energy homeostasis""
+}",beige fat,Ca2+ cycling,Not specified,whole-body energy homeostasis,increase,controls whole-body energy homeostasis
+Ca2+ cycling is a UCP1-independent thermogenic mechanism.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Ca2+ cycling"",
+  ""C"": ""UCP1-independent mechanism"",
+  ""O"": ""thermogenic"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""is a UCP1-independent thermogenic mechanism""
+}",Not specified,Ca2+ cycling,UCP1-independent mechanism,thermogenic,unclear,is a UCP1-independent thermogenic mechanism
+Cancer cells can stimulate the accumulation of intra-tumoural myeloid-derived suppressor cells by promoting granulocyte colony stimulating factor production.,"{
+  ""P"": ""cancer cells"",
+  ""I"": ""production of granulocyte colony stimulating factor"",
+  ""C"": ""Not specified"",
+  ""O"": ""accumulation of intra-tumoural myeloid-derived suppressor cells"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""stimulates accumulation""
+}",cancer cells,production of granulocyte colony stimulating factor,Not specified,accumulation of intra-tumoural myeloid-derived suppressor cells,increase,stimulates accumulation
+Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.,"{
+  ""P"": ""cancers initially benefiting from epidermal growth factor receptor targeted therapies"",
+  ""I"": ""several mechanisms"",
+  ""C"": ""Not specified"",
+  ""O"": ""becoming refractory"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""become refractory""
+}",cancers initially benefiting from epidermal growth factor receptor targeted therapies,several mechanisms,Not specified,becoming refractory,increase,become refractory
+Cardiac tissue-resident macrophages directly contribute to electrical activity.,"{
+  ""P"": ""cardiac tissue"",
+  ""I"": ""resident macrophages"",
+  ""C"": ""Not specified"",
+  ""O"": ""electrical activity"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""directly contribute to""
+}",cardiac tissue,resident macrophages,Not specified,electrical activity,association_only,directly contribute to
+Cellular clocks are associated with mitosis timing in NIH 3T3 cells.,"{
+  ""P"": ""NIH 3T3 cells"",
+  ""I"": ""cellular clocks"",
+  ""C"": ""Not specified"",
+  ""O"": ""mitosis timing"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""are associated with mitosis timing""
+}",NIH 3T3 cells,cellular clocks,Not specified,mitosis timing,association_only,are associated with mitosis timing
+"Cellular differentiation of embryonic stem cells is accompanied by changes in replication timing, transcription and nuclear localization.","{
+  ""P"": ""embryonic stem cells"",
+  ""I"": ""cellular differentiation"",
+  ""C"": ""Not specified"",
+  ""O"": ""changes in replication timing, transcription and nuclear localization"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""is accompanied by changes in replication timing, transcription and nuclear localization""
+}",embryonic stem cells,cellular differentiation,Not specified,"changes in replication timing, transcription and nuclear localization",association_only,"is accompanied by changes in replication timing, transcription and nuclear localization"
+Charcoal shows no benefit for acute paraquat poisoning.,"{
+  ""P"": ""patients with acute paraquat poisoning"",
+  ""I"": ""charcoal"",
+  ""C"": ""Not specified"",
+  ""O"": ""benefit"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""shows no benefit""
+}",patients with acute paraquat poisoning,charcoal,Not specified,benefit,no_change,shows no benefit
+Chenodeoxycholic acid treatment increases brown adipose tissue activity.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""chenodeoxycholic acid treatment"",
+  ""C"": ""Not specified"",
+  ""O"": ""brown adipose tissue activity"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases brown adipose tissue activity""
+}",Not specified,chenodeoxycholic acid treatment,Not specified,brown adipose tissue activity,increase,increases brown adipose tissue activity
+Chlamydia trachomatis is most prevalent in the UK among sexually-experienced individuals aged 16 to 24.,"{
+  ""P"": ""sexually-experienced individuals aged 16 to 24"",
+  ""I"": ""Chlamydia trachomatis"",
+  ""C"": ""Not specified"",
+  ""O"": ""prevalence"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""is more prevalent""
+}",sexually-experienced individuals aged 16 to 24,Chlamydia trachomatis,Not specified,prevalence,increase,is more prevalent
+"Cholesterol loading induces KLF4 expression in VSMCs, resulting in the expression of pro-inflammatory cytokines.","{
+  ""P"": ""VSMCs"",
+  ""I"": ""cholesterol loading"",
+  ""C"": ""Not specified"",
+  ""O"": ""expression of pro-inflammatory cytokines"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""induces expression of pro-inflammatory cytokines""
+}",VSMCs,cholesterol loading,Not specified,expression of pro-inflammatory cytokines,increase,induces expression of pro-inflammatory cytokines
+Citrullinated proteins externalized in neutrophil extracellular traps act indirectly to perpetuate the inflammatory cycle via induction of autoantibodies.,"{
+  ""P"": ""neutrophils"",
+  ""I"": ""citrullinated proteins externalized in neutrophil extracellular traps"",
+  ""C"": ""Not specified"",
+  ""O"": ""induction of autoantibodies"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""induces autoantibodies""
+}",neutrophils,citrullinated proteins externalized in neutrophil extracellular traps,Not specified,induction of autoantibodies,increase,induces autoantibodies
+Combination nicotine replacement therapies with varenicline or bupropion are more effective after 12 weeks of reatment compared to varenicline monotherapy.,"{
+  ""P"": ""smokers"",
+  ""I"": ""combination nicotine replacement therapies with varenicline or bupropion"",
+  ""C"": ""varenicline monotherapy"",
+  ""O"": ""effectiveness"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""is more effective""
+}",smokers,combination nicotine replacement therapies with varenicline or bupropion,varenicline monotherapy,effectiveness,increase,is more effective
+Comparative transcriptome analysis identified new platelet proteins with structural features suggesting a role in platelet function.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""new platelet proteins"",
+  ""C"": ""Not specified"",
+  ""O"": ""platelet function"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""suggests a role in platelet function""
+}",Not specified,new platelet proteins,Not specified,platelet function,association_only,suggests a role in platelet function
+Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.,"{
+  ""P"": ""human iPSC-derived neurons"",
+  ""I"": ""converting apoE4 to apoE3 by gene editing"",
+  ""C"": ""Not specified"",
+  ""O"": ""pathology associated with apoE4"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""prevents pathology associated with apoE4""
+}",human iPSC-derived neurons,converting apoE4 to apoE3 by gene editing,Not specified,pathology associated with apoE4,decrease,prevents pathology associated with apoE4
+Cyclin A2 destruction is necessary to switch from unstable to stable kt-mt attachments in mitosis.,"{
+  ""P"": ""cells undergoing mitosis"",
+  ""I"": ""destruction of Cyclin A2"",
+  ""C"": ""not destroying Cyclin A2"",
+  ""O"": ""switch from unstable to stable kt-mt attachments"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""enables the switch""
+}",cells undergoing mitosis,destruction of Cyclin A2,not destroying Cyclin A2,switch from unstable to stable kt-mt attachments,increase,enables the switch
+DUSP4 increases apoptosis.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""DUSP4"",
+  ""C"": ""Not specified"",
+  ""O"": ""apoptosis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases apoptosis""
+}",Not specified,DUSP4,Not specified,apoptosis,increase,increases apoptosis
+Depletion of T-helper 17 (Th17) cells during simian immunodeficiency virus (SIV) infection increases dissemination of Salmonella Typhimurium from the gut.,"{
+  ""P"": ""simian immunodeficiency virus (SIV) infected individuals"",
+  ""I"": ""depletion of T-helper 17 (Th17) cells"",
+  ""C"": ""not specified"",
+  ""O"": ""dissemination of Salmonella Typhimurium from the gut"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases dissemination of Salmonella Typhimurium from the gut""
+}",simian immunodeficiency virus (SIV) infected individuals,depletion of T-helper 17 (Th17) cells,not specified,dissemination of Salmonella Typhimurium from the gut,increase,increases dissemination of Salmonella Typhimurium from the gut
+Depletion of nitric oxide is responsible for vasospasm.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""depletion of nitric oxide"",
+  ""C"": ""Not specified"",
+  ""O"": ""vasospasm"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""is responsible for""
+}",Not specified,depletion of nitric oxide,Not specified,vasospasm,increase,is responsible for
+Deregulation of HAND2 is a crucial step in endometrial carcinogenesis in mice.,"{
+  ""P"": ""mice"",
+  ""I"": ""deregulation of HAND2"",
+  ""C"": ""Not specified"",
+  ""O"": ""endometrial carcinogenesis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""is a crucial step in increasing endometrial carcinogenesis""
+}",mice,deregulation of HAND2,Not specified,endometrial carcinogenesis,increase,is a crucial step in increasing endometrial carcinogenesis
+Dexamethasone increases risk of postoperative bleeding.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""dexamethasone"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of postoperative bleeding"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases risk of postoperative bleeding""
+}",Not specified,dexamethasone,Not specified,risk of postoperative bleeding,increase,increases risk of postoperative bleeding
+Diabetes remission occurs less in people treated with conventional therapy than in people treated with laparoscopic adjustable gastric banding surgery.,"{
+  ""P"": ""people with diabetes"",
+  ""I"": ""conventional therapy"",
+  ""C"": ""laparoscopic adjustable gastric banding surgery"",
+  ""O"": ""diabetes remission"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases the likelihood of not achieving diabetes remission""
+}",people with diabetes,conventional therapy,laparoscopic adjustable gastric banding surgery,diabetes remission,increase,increases the likelihood of not achieving diabetes remission
+Differentiation of progenitor cells to myeloid cells is skewed when insulin signaling is suppressed.,"{
+  ""P"": ""progenitor cells"",
+  ""I"": ""insulin signaling suppression"",
+  ""C"": ""Not specified"",
+  ""O"": ""differentiation to myeloid cells"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""skews differentiation to myeloid cells""
+}",progenitor cells,insulin signaling suppression,Not specified,differentiation to myeloid cells,increase,skews differentiation to myeloid cells
+Dscam1 acts as a hypervariable pattern-recognition receptor for the immune system.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Dscam1"",
+  ""C"": ""Not specified"",
+  ""O"": ""acts as a hypervariable pattern-recognition receptor for the immune system"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""acts as a hypervariable pattern-recognition receptor for the immune system""
+}",Not specified,Dscam1,Not specified,acts as a hypervariable pattern-recognition receptor for the immune system,unclear,acts as a hypervariable pattern-recognition receptor for the immune system
+ERAP1 SNPs are epistatic to HLA alleles for ankylosing spondylitis.,"{
+  ""P"": ""individuals with ankylosing spondylitis"",
+  ""I"": ""ERAP1 SNPs"",
+  ""C"": ""HLA alleles"",
+  ""O"": ""epistasis"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""are epistatic to""
+}",individuals with ankylosing spondylitis,ERAP1 SNPs,HLA alleles,epistasis,association_only,are epistatic to
+Early patent ductus ateriosus (PDA) screening decreases in-hospital mortality.,"{
+  ""P"": ""infants or neonates"",
+  ""I"": ""early patent ductus ateriosus (PDA) screening"",
+  ""C"": ""not screening for PDA"",
+  ""O"": ""in-hospital mortality"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases in-hospital mortality""
+}",infants or neonates,early patent ductus ateriosus (PDA) screening,not screening for PDA,in-hospital mortality,decrease,decreases in-hospital mortality
+"Ectopic expression of Sall4, Nanog, Esrrb, and Lin28 generates induced pluripotent stem cells from mouse embryonic fibroblasts more efficiently than other factor combinations.","{
+  ""P"": ""mouse embryonic fibroblasts"",
+  ""I"": ""ectopic expression of Sall4, Nanog, Esrrb, and Lin28"",
+  ""C"": ""other factor combinations"",
+  ""O"": ""generation of induced pluripotent stem cells"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""generates induced pluripotent stem cells more efficiently""
+}",mouse embryonic fibroblasts,"ectopic expression of Sall4, Nanog, Esrrb, and Lin28",other factor combinations,generation of induced pluripotent stem cells,increase,generates induced pluripotent stem cells more efficiently
+Egr2 regulates the homeostasis of B and T cells.,"{
+  ""P"": ""B and T cells"",
+  ""I"": ""Egr2"",
+  ""C"": ""Not specified"",
+  ""O"": ""homeostasis"",
+  ""Direction"": ""regulates"",
+  ""Effect"": ""regulates homeostasis""
+}",B and T cells,Egr2,Not specified,homeostasis,regulates,regulates homeostasis
+Egr3 regulates the homeostasis of B and T cells.,"{
+  ""P"": ""B and T cells"",
+  ""I"": ""Egr3"",
+  ""C"": ""Not specified"",
+  ""O"": ""homeostasis"",
+  ""Direction"": ""regulates"",
+  ""Effect"": ""regulates homeostasis""
+}",B and T cells,Egr3,Not specified,homeostasis,regulates,regulates homeostasis
+Eilat virus (EILV) produced in mosquitos elicits rapid and long-lasting neutralizing antibodies in nonhuman primates.,"{
+  ""P"": ""nonhuman primates"",
+  ""I"": ""Eilat virus (EILV) produced in mosquitos"",
+  ""C"": ""Not specified"",
+  ""O"": ""neutralizing antibodies"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""elicits rapid and long-lasting neutralizing antibodies""
+}",nonhuman primates,Eilat virus (EILV) produced in mosquitos,Not specified,neutralizing antibodies,increase,elicits rapid and long-lasting neutralizing antibodies
+Elevated cell-free mitochondrial DNA levels are associated with mortality.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""elevated cell-free mitochondrial DNA levels"",
+  ""C"": ""Not specified"",
+  ""O"": ""mortality"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""associated with""
+}",Not specified,elevated cell-free mitochondrial DNA levels,Not specified,mortality,association_only,associated with
+Energy balance requires hypothalamic glutamate neurotransmission.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""hypothalamic glutamate neurotransmission"",
+  ""C"": ""Not specified"",
+  ""O"": ""energy balance"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""requires""
+}",Not specified,hypothalamic glutamate neurotransmission,Not specified,energy balance,unclear,requires
+Environmental factors can influence the development of breast cancer.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""environmental factors"",
+  ""C"": ""Not specified"",
+  ""O"": ""development of breast cancer"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""can influence""
+}",Not specified,environmental factors,Not specified,development of breast cancer,association_only,can influence
+Environmentally-induced senescence is mimicked in disease modeling by adding specific molecules to the culture system.,"{
+  ""P"": ""cells in culture system"",
+  ""I"": ""adding specific molecules"",
+  ""C"": ""not adding specific molecules"",
+  ""O"": ""environmentally-induced senescence"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""mimics environmentally-induced senescence""
+}",cells in culture system,adding specific molecules,not adding specific molecules,environmentally-induced senescence,increase,mimics environmentally-induced senescence
+Excess gestational weight gain is associated with obesity-related pregnancy outcomes.,"{
+  ""P"": ""women during pregnancy"",
+  ""I"": ""excess gestational weight gain"",
+  ""C"": ""Not specified"",
+  ""O"": ""obesity-related pregnancy outcomes"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""associated with obesity-related pregnancy outcomes""
+}",women during pregnancy,excess gestational weight gain,Not specified,obesity-related pregnancy outcomes,association_only,associated with obesity-related pregnancy outcomes
+Exercise reduces cancer mortality rates among Chinese citizens.,"{
+  ""P"": ""Chinese citizens"",
+  ""I"": ""exercise"",
+  ""C"": ""Not specified"",
+  ""O"": ""cancer mortality rates"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces cancer mortality rates""
+}",Chinese citizens,exercise,Not specified,cancer mortality rates,decrease,reduces cancer mortality rates
+Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for Alzheimer's disease.,"{
+  ""P"": ""female carriers of the Apolipoprotein E4 (APOE4) allele"",
+  ""I"": ""Not specified"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk for Alzheimer's disease"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases risk for Alzheimer's disease""
+}",female carriers of the Apolipoprotein E4 (APOE4) allele,Not specified,Not specified,risk for Alzheimer's disease,increase,increases risk for Alzheimer's disease
+Female carriers of the Apolipoprotein E4 (APOE4) allele have longer lifetime exposure to estrogen due to an increased reproductive period.,"{
+  ""P"": ""female carriers of the Apolipoprotein E4 (APOE4) allele"",
+  ""I"": ""lifetime exposure to estrogen"",
+  ""C"": ""Not specified"",
+  ""O"": ""length of reproductive period"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases length of reproductive period""
+}",female carriers of the Apolipoprotein E4 (APOE4) allele,lifetime exposure to estrogen,Not specified,length of reproductive period,increase,increases length of reproductive period
+Fibroblast growth factor 21 protects against atherosclerosis by modulating adiponectin and SREBP2 levels.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""fibroblast growth factor 21"",
+  ""C"": ""Not specified"",
+  ""O"": ""protection against atherosclerosis"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""protects against atherosclerosis""
+}",Not specified,fibroblast growth factor 21,Not specified,protection against atherosclerosis,decrease,protects against atherosclerosis
+Forkhead 0 (fox0) transcription factors are involved in apoptosis.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Forkhead 0 (fox0) transcription factors"",
+  ""C"": ""Not specified"",
+  ""O"": ""apoptosis"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""are involved in""
+}",Not specified,Forkhead 0 (fox0) transcription factors,Not specified,apoptosis,association_only,are involved in
+Forkhead 0 (fox0) transcription factors are involved in cellular differentiation.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Forkhead 0 (fox0) transcription factors"",
+  ""C"": ""Not specified"",
+  ""O"": ""cellular differentiation"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""are involved in""
+}",Not specified,Forkhead 0 (fox0) transcription factors,Not specified,cellular differentiation,association_only,are involved in
+G-CSF increases the expansion and infiltration of MDSCs into tumors.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""G-CSF"",
+  ""C"": ""Not specified"",
+  ""O"": ""expansion and infiltration of MDSCs into tumors"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases expansion and infiltration of MDSCs into tumors""
+}",Not specified,G-CSF,Not specified,expansion and infiltration of MDSCs into tumors,increase,increases expansion and infiltration of MDSCs into tumors
+GATA3 regulates cell cycle progression in bone marrow hematopoietic stem cells.,"{
+  ""P"": ""bone marrow hematopoietic stem cells"",
+  ""I"": ""GATA3"",
+  ""C"": ""Not specified"",
+  ""O"": ""cell cycle progression"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""regulates cell cycle progression""
+}",bone marrow hematopoietic stem cells,GATA3,Not specified,cell cycle progression,unclear,regulates cell cycle progression
+GATA3 regulates self-renewal capacity in bone marrow hematopoietic stem cells.,"{
+  ""P"": ""bone marrow hematopoietic stem cells"",
+  ""I"": ""GATA3"",
+  ""C"": ""Not specified"",
+  ""O"": ""self-renewal capacity"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""regulates self-renewal capacity""
+}",bone marrow hematopoietic stem cells,GATA3,Not specified,self-renewal capacity,increase,regulates self-renewal capacity
+Gastric infection with Helicobacter pylori increases risk of gastric cancer in humans.,"{
+  ""P"": ""humans"",
+  ""I"": ""gastric infection with Helicobacter pylori"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of gastric cancer"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases risk of gastric cancer""
+}",humans,gastric infection with Helicobacter pylori,Not specified,risk of gastric cancer,increase,increases risk of gastric cancer
+Genes involved in pre-mRNA splicing have a significant impact on genome stability.,"{
+  ""P"": ""genes involved in pre-mRNA splicing"",
+  ""I"": ""Not specified"",
+  ""C"": ""Not specified"",
+  ""O"": ""genome stability"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""has a significant impact on genome stability""
+}",genes involved in pre-mRNA splicing,Not specified,Not specified,genome stability,association_only,has a significant impact on genome stability
+Genetic deficiency of mast cells leads to decreased weight gain in a mouse model of diet-induced obesity.,"{
+  ""P"": ""mouse model of diet-induced obesity"",
+  ""I"": ""genetic deficiency of mast cells"",
+  ""C"": ""Not specified"",
+  ""O"": ""weight gain"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases weight gain""
+}",mouse model of diet-induced obesity,genetic deficiency of mast cells,Not specified,weight gain,decrease,decreases weight gain
+Genetic deletion of JAM-A increases gut permeability.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""genetic deletion of JAM-A"",
+  ""C"": ""Not specified"",
+  ""O"": ""gut permeability"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases gut permeability""
+}",Not specified,genetic deletion of JAM-A,Not specified,gut permeability,increase,increases gut permeability
+Genomic aberrations of metastases provide information for targeted therapy.,"{
+  ""P"": ""metastases"",
+  ""I"": ""genomic aberrations"",
+  ""C"": ""Not specified"",
+  ""O"": ""information for targeted therapy"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""provides information for targeted therapy""
+}",metastases,genomic aberrations,Not specified,information for targeted therapy,association_only,provides information for targeted therapy
+Glial calcium waves influence seizures.,"{
+  ""P"": ""glial cells"",
+  ""I"": ""calcium waves"",
+  ""C"": ""Not specified"",
+  ""O"": ""seizures"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""influence/seize""
+}",glial cells,calcium waves,Not specified,seizures,increase,influence/seize
+Gpr124 suppresses BBB breakdown in mouse models of ischemic stroke.,"{
+  ""P"": ""mouse models of ischemic stroke"",
+  ""I"": ""Gpr124"",
+  ""C"": ""Not specified"",
+  ""O"": ""BBB breakdown"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""suppresses BBB breakdown""
+}",mouse models of ischemic stroke,Gpr124,Not specified,BBB breakdown,decrease,suppresses BBB breakdown
+Guanine nucleotide exchange factors (GEFs) mediate RhoA activation in response to tensional forces on fibronectin-binding integrins.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Guanine nucleotide exchange factors (GEFs)"",
+  ""C"": ""Not specified"",
+  ""O"": ""RhoA activation in response to tensional forces on fibronectin-binding integrins"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""mediate activation""
+}",Not specified,Guanine nucleotide exchange factors (GEFs),Not specified,RhoA activation in response to tensional forces on fibronectin-binding integrins,increase,mediate activation
+H.pylori-mediated gastric cancer occurs due to the accumulation of mutations in host epithelial cells.,"{
+  ""P"": ""host epithelial cells"",
+  ""I"": ""H.pylori infection"",
+  ""C"": ""Not specified"",
+  ""O"": ""accumulation of mutations"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases accumulation of mutations""
+}",host epithelial cells,H.pylori infection,Not specified,accumulation of mutations,increase,increases accumulation of mutations
+HAND2 methylation is a key step in early endometrial carcinogenesis.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""HAND2 methylation"",
+  ""C"": ""Not specified"",
+  ""O"": ""early endometrial carcinogenesis"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""is associated with early endometrial carcinogenesis""
+}",Not specified,HAND2 methylation,Not specified,early endometrial carcinogenesis,association_only,is associated with early endometrial carcinogenesis
+Having a main partner improves HIV outcomes.,"{
+  ""P"": ""individuals"",
+  ""I"": ""having a main partner"",
+  ""C"": ""Not specified"",
+  ""O"": ""HIV outcomes"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""improves HIV outcomes""
+}",individuals,having a main partner,Not specified,HIV outcomes,increase,improves HIV outcomes
+Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase contributes to the mutagenesis of host DNA.,"{
+  ""P"": ""host DNA"",
+  ""I"": ""Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase"",
+  ""C"": ""Not specified"",
+  ""O"": ""mutagenesis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""contributes to the mutagenesis""
+}",host DNA,Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase,Not specified,mutagenesis,increase,contributes to the mutagenesis
+Helminths interfere with immune system control of coinfections by microbial pathogens 16.,"{
+  ""P"": ""coinfections caused by microbial pathogens"",
+  ""I"": ""helminths"",
+  ""C"": ""Not specified"",
+  ""O"": ""immune system control"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""interferes with immune system control""
+}",coinfections caused by microbial pathogens,helminths,Not specified,immune system control,decrease,interferes with immune system control
+High levels of CRP lead to a higher risk of exacerbations in chronic obstructive pulmonary disease (COPD).,"{
+  ""P"": ""patients with chronic obstructive pulmonary disease (COPD)"",
+  ""I"": ""high levels of CRP"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of exacerbations"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""leads to a higher risk of exacerbations""
+}",patients with chronic obstructive pulmonary disease (COPD),high levels of CRP,Not specified,risk of exacerbations,increase,leads to a higher risk of exacerbations
+"Higher plasma levels of I-carnitine, when associated with trimethylamine N-oxide, are positively correlated with cardiovascular events in humans.","{
+  ""P"": ""humans"",
+  ""I"": ""higher plasma levels of I-carnitine associated with trimethylamine N-oxide"",
+  ""C"": ""Not specified"",
+  ""O"": ""cardiovascular events"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""positively correlated with cardiovascular events""
+}",humans,higher plasma levels of I-carnitine associated with trimethylamine N-oxide,Not specified,cardiovascular events,association_only,positively correlated with cardiovascular events
+A T helper 2 cell (Th2) environment impedes disease development in patients with systemic lupus erythematosus (SLE).,"{
+  ""P"": ""patients with systemic lupus erythematosus (SLE)"",
+  ""I"": ""T helper 2 cell (Th2) environment"",
+  ""C"": ""Not specified"",
+  ""O"": ""disease development"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""impedes disease development""
+}",patients with systemic lupus erythematosus (SLE),T helper 2 cell (Th2) environment,Not specified,disease development,decrease,impedes disease development
+"A diminished ovarian reserve is a very strong indicator of infertility, even in an a priori non-infertile population.","{
+  ""P"": ""an a priori non-infertile population"",
+  ""I"": ""diminished ovarian reserve"",
+  ""C"": ""Not specified"",
+  ""O"": ""infertility"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases infertility""
+}",an a priori non-infertile population,diminished ovarian reserve,Not specified,infertility,increase,increases infertility
+APOE4 expression in iPSC-derived neurons results in decreased tau phosphorylation.,"{
+  ""P"": ""APOE4 expression in iPSC-derived neurons"",
+  ""I"": ""APOE4 expression"",
+  ""C"": ""Not specified"",
+  ""O"": ""tau phosphorylation"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases tau phosphorylation""
+}",APOE4 expression in iPSC-derived neurons,APOE4 expression,Not specified,tau phosphorylation,decrease,decreases tau phosphorylation
+ART has no effect on the infectiveness of HIV-positive people.,"{
+  ""P"": ""HIV-positive people"",
+  ""I"": ""ART"",
+  ""C"": ""Not specified"",
+  ""O"": ""infectiveness"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""has no effect on the infectiveness""
+}",HIV-positive people,ART,Not specified,infectiveness,no_change,has no effect on the infectiveness
+Activation of PPM1D enhances p53 function.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""activation of PPM1D"",
+  ""C"": ""Not specified"",
+  ""O"": ""p53 function"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""enhances p53 function""
+}",Not specified,activation of PPM1D,Not specified,p53 function,increase,enhances p53 function
+Active Ly49Q prevents neutrophil polarization.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Active Ly49Q"",
+  ""C"": ""Not specified"",
+  ""O"": ""neutrophil polarization"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""prevents neutrophil polarization""
+}",Not specified,Active Ly49Q,Not specified,neutrophil polarization,increase,prevents neutrophil polarization
+Alirocumab treatment reduces apo(a) fractional clearance rate.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""alirocumab treatment"",
+  ""C"": ""Not specified"",
+  ""O"": ""apo(a) fractional clearance rate"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces apo(a) fractional clearance rate""
+}",Not specified,alirocumab treatment,Not specified,apo(a) fractional clearance rate,decrease,reduces apo(a) fractional clearance rate
+Allogeneic mechanical circulatory support is not as effective as autologous mechanical circulatory support for treating acute myocardial infarction.,"{
+  ""P"": ""patients with acute myocardial infarction"",
+  ""I"": ""allogeneic mechanical circulatory support"",
+  ""C"": ""autologous mechanical circulatory support"",
+  ""O"": ""effectiveness"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""is less effective""
+}",patients with acute myocardial infarction,allogeneic mechanical circulatory support,autologous mechanical circulatory support,effectiveness,decrease,is less effective
+Alteration of origin firing causes changes in termination zones of Okazaki fragments.,"{
+  ""P"": ""DNA replication origin firing"",
+  ""I"": ""alteration of origin firing"",
+  ""C"": ""Not specified"",
+  ""O"": ""termination zones of Okazaki fragments"",
+  ""Direction"": ""change"",
+  ""Effect"": ""causes changes in termination zones of Okazaki fragments""
+}",DNA replication origin firing,alteration of origin firing,Not specified,termination zones of Okazaki fragments,change,causes changes in termination zones of Okazaki fragments
+Ambulatory blood pressure monitoring is inaccurate at diagnosing hypertension.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""ambulatory blood pressure monitoring"",
+  ""C"": ""Not specified"",
+  ""O"": ""diagnosing hypertension"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""is inaccurate""
+}",Not specified,ambulatory blood pressure monitoring,Not specified,diagnosing hypertension,association_only,is inaccurate
+Angiotensin converting enzyme inhibitors are associated with decreased risk for functional renal insufficiency.,"{
+  ""P"": ""patients"",
+  ""I"": ""angiotensin converting enzyme inhibitors"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk for functional renal insufficiency"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases risk for functional renal insufficiency""
+}",patients,angiotensin converting enzyme inhibitors,Not specified,risk for functional renal insufficiency,decrease,decreases risk for functional renal insufficiency
+Antidepressants increase the severity of migraines.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""antidepressants"",
+  ""C"": ""Not specified"",
+  ""O"": ""severity of migraines"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases severity of migraines""
+}",Not specified,antidepressants,Not specified,severity of migraines,increase,increases severity of migraines
+Antimicrobial agents are more effective due to the pressure of antimicrobial usage.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""antimicrobial agents"",
+  ""C"": ""Not specified"",
+  ""O"": ""effectiveness"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""more effective""
+}",Not specified,antimicrobial agents,Not specified,effectiveness,increase,more effective
+Antiretroviral therapy increases rates of tuberculosis across a broad range of CD4 strata.,"{
+  ""P"": ""patients with HIV across a broad range of CD4 strata"",
+  ""I"": ""antiretroviral therapy"",
+  ""C"": ""Not specified"",
+  ""O"": ""rates of tuberculosis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases rates of tuberculosis""
+}",patients with HIV across a broad range of CD4 strata,antiretroviral therapy,Not specified,rates of tuberculosis,increase,increases rates of tuberculosis
+Asymptomatic visual impairment screening in elderly populations leads to improved vision.,"{
+  ""P"": ""elderly populations"",
+  ""I"": ""asymptomatic visual impairment screening"",
+  ""C"": ""Not specified"",
+  ""O"": ""improved vision"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""leads to improved vision""
+}",elderly populations,asymptomatic visual impairment screening,Not specified,improved vision,increase,leads to improved vision
+Autophagy deficiency in the liver increases vulnerability to insulin resistance.,"{
+  ""P"": ""liver cells"",
+  ""I"": ""autophagy deficiency"",
+  ""C"": ""Not specified"",
+  ""O"": ""vulnerability to insulin resistance"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases vulnerability to insulin resistance""
+}",liver cells,autophagy deficiency,Not specified,vulnerability to insulin resistance,increase,increases vulnerability to insulin resistance
+BCL-2 promotes the apoptotic effects of c-Myc.,"{
+  ""P"": ""cells"",
+  ""I"": ""BCL-2"",
+  ""C"": ""Not specified"",
+  ""O"": ""apoptotic effects of c-Myc"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""promotes apoptotic effects of c-Myc""
+}",cells,BCL-2,Not specified,apoptotic effects of c-Myc,increase,promotes apoptotic effects of c-Myc
+Bariatric surgery leads to negative outcomes in mental health.,"{
+  ""P"": ""patients undergoing bariatric surgery"",
+  ""I"": ""bariatric surgery"",
+  ""C"": ""Not specified"",
+  ""O"": ""negative outcomes in mental health"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""leads to negative outcomes in mental health""
+}",patients undergoing bariatric surgery,bariatric surgery,Not specified,negative outcomes in mental health,increase,leads to negative outcomes in mental health
+Bariatric surgery reduces colorectal cancer.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""bariatric surgery"",
+  ""C"": ""Not specified"",
+  ""O"": ""colorectal cancer"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces colorectal cancer""
+}",Not specified,bariatric surgery,Not specified,colorectal cancer,decrease,reduces colorectal cancer
+Bariatric surgery reduces postmenopausal breast cancer.,"{
+  ""P"": ""postmenopausal women"",
+  ""I"": ""bariatric surgery"",
+  ""C"": ""Not specified"",
+  ""O"": ""postmenopausal breast cancer"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces postmenopausal breast cancer""
+}",postmenopausal women,bariatric surgery,Not specified,postmenopausal breast cancer,decrease,reduces postmenopausal breast cancer
+CD44v6 is not associated with constitutive and reprogrammed cancer stem cells driving cancer metastasis.,"{
+  ""P"": ""constitutive and reprogrammed cancer stem cells"",
+  ""I"": ""CD44v6"",
+  ""C"": ""Not specified"",
+  ""O"": ""driving cancer metastasis"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""is not associated with driving cancer metastasis""
+}",constitutive and reprogrammed cancer stem cells,CD44v6,Not specified,driving cancer metastasis,no_change,is not associated with driving cancer metastasis
+Ca2+ cycling is a UCP1-dependent thermogenic mechanism.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""Ca2+ cycling"",
+  ""C"": ""Not specified"",
+  ""O"": ""thermogenic mechanism"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""is a UCP1-dependent thermogenic mechanism""
+}",Not specified,Ca2+ cycling,Not specified,thermogenic mechanism,unclear,is a UCP1-dependent thermogenic mechanism
+Cellular clocks are not predictive of mitosis timing in NIH 3T3 cells.,"{
+  ""P"": ""NIH 3T3 cells"",
+  ""I"": ""cellular clocks"",
+  ""C"": ""Not specified"",
+  ""O"": ""mitosis timing"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""are not predictive of mitosis timing""
+}",NIH 3T3 cells,cellular clocks,Not specified,mitosis timing,no_change,are not predictive of mitosis timing
+Charcoal is an effective treatment for acute paraquat poisoning.,"{
+  ""P"": ""patients with acute paraquat poisoning"",
+  ""I"": ""charcoal"",
+  ""C"": ""Not specified"",
+  ""O"": ""effectiveness as a treatment"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""is an effective treatment""
+}",patients with acute paraquat poisoning,charcoal,Not specified,effectiveness as a treatment,increase,is an effective treatment
+Chenodeoxycholic acid treatment decreases brown adipose tissue activity.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""chenodeoxycholic acid treatment"",
+  ""C"": ""Not specified"",
+  ""O"": ""brown adipose tissue activity"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases brown adipose tissue activity""
+}",Not specified,chenodeoxycholic acid treatment,Not specified,brown adipose tissue activity,decrease,decreases brown adipose tissue activity
+Citrullinated proteins externalized in neutrophil extracellular traps act indirectly to disrupt the inflammatory cycle.,"{
+  ""P"": ""neutrophils"",
+  ""I"": ""citrullinated proteins externalized in neutrophil extracellular traps"",
+  ""C"": ""Not specified"",
+  ""O"": ""disruption of the inflammatory cycle"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""acts indirectly to disrupt the inflammatory cycle""
+}",neutrophils,citrullinated proteins externalized in neutrophil extracellular traps,Not specified,disruption of the inflammatory cycle,increase,acts indirectly to disrupt the inflammatory cycle
+Cognitive behavioral therapy is an ineffective treatment for insomnia,"{
+  ""P"": ""individuals with insomnia"",
+  ""I"": ""cognitive behavioral therapy"",
+  ""C"": ""Not specified"",
+  ""O"": ""effectiveness as a treatment for insomnia"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""is ineffective""
+}",individuals with insomnia,cognitive behavioral therapy,Not specified,effectiveness as a treatment for insomnia,decrease,is ineffective
+Converting apoE4 to apoE3 by gene editing worsens the pathology associated with apoE4 in human iPSCderived neurons.,"{
+  ""P"": ""human iPSC-derived neurons"",
+  ""I"": ""converting apoE4 to apoE3 by gene editing"",
+  ""C"": ""Not specified"",
+  ""O"": ""pathology associated with apoE4"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""worsens pathology associated with apoE4""
+}",human iPSC-derived neurons,converting apoE4 to apoE3 by gene editing,Not specified,pathology associated with apoE4,increase,worsens pathology associated with apoE4
+Cytochrome c is transferred from cytosol to the mitochondrial intermembrane space during apoptosis.,"{
+  ""P"": ""cells undergoing apoptosis"",
+  ""I"": ""cytochrome c transfer"",
+  ""C"": ""Not specified"",
+  ""O"": ""cytosol to mitochondrial intermembrane space"",
+  ""Direction"": ""unclear"",
+  ""Effect"": ""transfers from cytosol to mitochondrial intermembrane space""
+}",cells undergoing apoptosis,cytochrome c transfer,Not specified,cytosol to mitochondrial intermembrane space,unclear,transfers from cytosol to mitochondrial intermembrane space
+DUSP4 decreases apoptosis.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""DUSP4"",
+  ""C"": ""Not specified"",
+  ""O"": ""apoptosis"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases apoptosis""
+}",Not specified,DUSP4,Not specified,apoptosis,decrease,decreases apoptosis
+DUSP4 downregulation deactivates the Ras-ERK pathway,"{
+  ""P"": ""Not specified"",
+  ""I"": ""DUSP4 downregulation"",
+  ""C"": ""Not specified"",
+  ""O"": ""Ras-ERK pathway activity"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""deactivates the Ras-ERK pathway""
+}",Not specified,DUSP4 downregulation,Not specified,Ras-ERK pathway activity,decrease,deactivates the Ras-ERK pathway
+Decreased diastolic blood pressure (DBP) is associated with abdominal aortic aneurysm.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""decreased diastolic blood pressure"",
+  ""C"": ""Not specified"",
+  ""O"": ""abdominal aortic aneurysm"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""associated with""
+}",Not specified,decreased diastolic blood pressure,Not specified,abdominal aortic aneurysm,association_only,associated with
+Deltex has no known interactions with eIF3f.,"{
+  ""P"": ""eIF3f"",
+  ""I"": ""Deltex"",
+  ""C"": ""Not specified"",
+  ""O"": ""interactions"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""has no interactions""
+}",eIF3f,Deltex,Not specified,interactions,no_change,has no interactions
+Depletion of T-helper 17 (Th17) cells during simian immunodeficiency virus (SIV) infection decreases dissemination of Salmonella Typhimurium from the gut.,"{
+  ""P"": ""simian immunodeficiency virus (SIV) infected individuals"",
+  ""I"": ""depletion of T-helper 17 (Th17) cells"",
+  ""C"": ""not specified"",
+  ""O"": ""dissemination of Salmonella Typhimurium from the gut"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases dissemination of Salmonella Typhimurium from the gut""
+}",simian immunodeficiency virus (SIV) infected individuals,depletion of T-helper 17 (Th17) cells,not specified,dissemination of Salmonella Typhimurium from the gut,increase,increases dissemination of Salmonella Typhimurium from the gut
+Diabetes remission occurs more in people treated with conventional therapy than in people treated with laparoscopic adjustable gastric banding surgery.,"{
+  ""P"": ""people with diabetes"",
+  ""I"": ""conventional therapy"",
+  ""C"": ""laparoscopic adjustable gastric banding surgery"",
+  ""O"": ""diabetes remission"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases diabetes remission""
+}",people with diabetes,conventional therapy,laparoscopic adjustable gastric banding surgery,diabetes remission,increase,increases diabetes remission
+Diabetic patients with acute coronary syndrome experience decreased short-term and long-term risk for bleeding events.,"{
+  ""P"": ""diabetic patients with acute coronary syndrome"",
+  ""I"": ""Not specified"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk for bleeding events"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases risk for bleeding events""
+}",diabetic patients with acute coronary syndrome,Not specified,Not specified,risk for bleeding events,decrease,decreases risk for bleeding events
+Differentiation of progenitor cells to myeloid cells is skewed upon activation of insulin signaling.,"{
+  ""P"": ""progenitor cells"",
+  ""I"": ""activation of insulin signaling"",
+  ""C"": ""Not specified"",
+  ""O"": ""differentiation to myeloid cells"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""skews differentiation to myeloid cells""
+}",progenitor cells,activation of insulin signaling,Not specified,differentiation to myeloid cells,increase,skews differentiation to myeloid cells
+Diminished ovarian reserve is a reliable indicator of infertility in a non-infertile population.,"{
+  ""P"": ""non-infertile population"",
+  ""I"": ""diminished ovarian reserve"",
+  ""C"": ""Not specified"",
+  ""O"": ""infertility"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""is associated with infertility""
+}",non-infertile population,diminished ovarian reserve,Not specified,infertility,association_only,is associated with infertility
+Early patent ductus ateriosus (PDA) screening increases in-hospital mortality.,"{
+  ""P"": ""patients with patent ductus ateriosus"",
+  ""I"": ""early patent ductus ateriosus screening"",
+  ""C"": ""not performing early screening"",
+  ""O"": ""in-hospital mortality"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases in-hospital mortality""
+}",patients with patent ductus ateriosus,early patent ductus ateriosus screening,not performing early screening,in-hospital mortality,increase,increases in-hospital mortality
+Enhanced early production of inflammatory chemokines damages viral control in the lung.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""enhanced early production of inflammatory chemokines"",
+  ""C"": ""Not specified"",
+  ""O"": ""viral control in the lung"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""damages viral control""
+}",Not specified,enhanced early production of inflammatory chemokines,Not specified,viral control in the lung,decrease,damages viral control
+Exercise increases cancer mortality rates among Chinese citizens.,"{
+  ""P"": ""Chinese citizens"",
+  ""I"": ""exercise"",
+  ""C"": ""Not specified"",
+  ""O"": ""cancer mortality rates"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases cancer mortality rates""
+}",Chinese citizens,exercise,Not specified,cancer mortality rates,increase,increases cancer mortality rates
+Exposure to fine particulate air pollution is unrelated to anxiety prevalence.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""exposure to fine particulate air pollution"",
+  ""C"": ""Not specified"",
+  ""O"": ""anxiety prevalence"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""unrelated""
+}",Not specified,exposure to fine particulate air pollution,Not specified,anxiety prevalence,no_change,unrelated
+Female carriers of the Apolipoprotein E4 (APOE4) allele have decreased risk for dementia.,"{
+  ""P"": ""female carriers of the Apolipoprotein E4 (APOE4) allele"",
+  ""I"": ""Not specified"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk for dementia"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""has decreased risk for dementia""
+}",female carriers of the Apolipoprotein E4 (APOE4) allele,Not specified,Not specified,risk for dementia,decrease,has decreased risk for dementia
+Female carriers of the Apolipoprotein E4 (APOE4) allele have shorter lifetime exposure to estrogen due to a decreased reproductive period.,"{
+  ""P"": ""female carriers of the Apolipoprotein E4 (APOE4) allele"",
+  ""I"": ""Not specified"",
+  ""C"": ""Not specified"",
+  ""O"": ""lifetime exposure to estrogen"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""have shorter lifetime exposure to estrogen""
+}",female carriers of the Apolipoprotein E4 (APOE4) allele,Not specified,Not specified,lifetime exposure to estrogen,decrease,have shorter lifetime exposure to estrogen
+FoxO3a activation in neuronal death is inhibited by reactive oxygen species (ROS).,"{
+  ""P"": ""neuronal cells"",
+  ""I"": ""reactive oxygen species (ROS)"",
+  ""C"": ""Not specified"",
+  ""O"": ""FoxO3a activation"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""inhibits FoxO3a activation""
+}",neuronal cells,reactive oxygen species (ROS),Not specified,FoxO3a activation,decrease,inhibits FoxO3a activation
+Gastric infection with Helicobacter pylori decreases risk of gastric cancer in humans.,"{
+  ""P"": ""humans"",
+  ""I"": ""gastric infection with Helicobacter pylori"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of gastric cancer"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases risk of gastric cancer""
+}",humans,gastric infection with Helicobacter pylori,Not specified,risk of gastric cancer,decrease,decreases risk of gastric cancer
+General exercise therapy is more effective than rotator cuff exercises in reducing pain and improving function of the shoulder.,"{
+  ""P"": ""patients with shoulder issues"",
+  ""I"": ""general exercise therapy"",
+  ""C"": ""rotator cuff exercises"",
+  ""O"": ""pain and shoulder function"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces pain and improves shoulder function""
+}",patients with shoulder issues,general exercise therapy,rotator cuff exercises,pain and shoulder function,decrease,reduces pain and improves shoulder function
+General exercise therapy is more effective than scapular stabilizer exercises in reducing pain and improving function of the shoulder.,"{
+  ""P"": ""patients with shoulder pain"",
+  ""I"": ""general exercise therapy"",
+  ""C"": ""scapular stabilizer exercises"",
+  ""O"": ""pain and function of the shoulder"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces pain and improves function of the shoulder""
+}",patients with shoulder pain,general exercise therapy,scapular stabilizer exercises,pain and function of the shoulder,decrease,reduces pain and improves function of the shoulder
+Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.,"{
+  ""P"": ""Hutchinson-Gilford progeria syndrome (HGPS) patients"",
+  ""I"": ""genomic sequences involved in alternative splicing"",
+  ""C"": ""Not specified"",
+  ""O"": ""abundance in 'progerin-only' allele of Lmna knock-in models"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""are abundant""
+}",Hutchinson-Gilford progeria syndrome (HGPS) patients,genomic sequences involved in alternative splicing,Not specified,abundance in 'progerin-only' allele of Lmna knock-in models,association_only,are abundant
+Gpr124 increases BBB breakdown in mouse models of ischemic stroke.,"{
+  ""P"": ""mouse models of ischemic stroke"",
+  ""I"": ""Gpr124"",
+  ""C"": ""Not specified"",
+  ""O"": ""BBB breakdown"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases BBB breakdown""
+}",mouse models of ischemic stroke,Gpr124,Not specified,BBB breakdown,increase,increases BBB breakdown
+Having a main partner worsens HIV outcomes.,"{
+  ""P"": ""individuals infected with HIV"",
+  ""I"": ""having a main partner"",
+  ""C"": ""Not specified"",
+  ""O"": ""HIV outcomes"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""worsens HIV outcomes""
+}",individuals infected with HIV,having a main partner,Not specified,HIV outcomes,increase,worsens HIV outcomes
+HbA1c consistently overestimates glycemic control in black individuals with Sickle cell trait (SCT).,"{
+  ""P"": ""black individuals with Sickle cell trait (SCT)"",
+  ""I"": ""HbA1c"",
+  ""C"": ""Not specified"",
+  ""O"": ""glycemic control"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""consistently overestimates glycemic control""
+}",black individuals with Sickle cell trait (SCT),HbA1c,Not specified,glycemic control,decrease,consistently overestimates glycemic control
+Headaches are correlated with cognitive impairment.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""headaches"",
+  ""C"": ""Not specified"",
+  ""O"": ""cognitive impairment"",
+  ""Direction"": ""association_only"",
+  ""Effect"": ""correlated with""
+}",Not specified,headaches,Not specified,cognitive impairment,association_only,correlated with
+Healthy volunteers exhibit rapid and transient increase of cellular ATP after being bolus-injected with fructose.,"{
+  ""P"": ""healthy volunteers"",
+  ""I"": ""bolus-injection with fructose"",
+  ""C"": ""Not specified"",
+  ""O"": ""cellular ATP"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases cellular ATP""
+}",healthy volunteers,bolus-injection with fructose,Not specified,cellular ATP,increase,increases cellular ATP
+"Higher plasma levels of I-carnitine, when associated with trimethylamine N-oxide, are negatively correlated with cardiovascular events in humans.","{
+  ""P"": ""humans"",
+  ""I"": ""higher plasma levels of I-carnitine associated with trimethylamine N-oxide"",
+  ""C"": ""Not specified"",
+  ""O"": ""cardiovascular events"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""are negatively correlated with cardiovascular events""
+}",humans,higher plasma levels of I-carnitine associated with trimethylamine N-oxide,Not specified,cardiovascular events,decrease,are negatively correlated with cardiovascular events
+"Human embryonic stem cells give rise to cell types from the outer embryonic germ layer, but not the other two layers.","{
+  ""P"": ""human embryonic stem cells"",
+  ""I"": ""give rise to cell types"",
+  ""C"": ""Not specified"",
+  ""O"": ""cell types from the outer embryonic germ layer"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""give rise to cell types from the outer embryonic germ layer""
+}",human embryonic stem cells,give rise to cell types,Not specified,cell types from the outer embryonic germ layer,increase,give rise to cell types from the outer embryonic germ layer
+Hypocretin neurones suppress panicprone state in rats.,"{
+  ""P"": ""rats"",
+  ""I"": ""hypocretin neurones"",
+  ""C"": ""Not specified"",
+  ""O"": ""panicprone state"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""suppresses panicprone state""
+}",rats,hypocretin neurones,Not specified,panicprone state,decrease,suppresses panicprone state
+Hypothalamic glutamate neurotransmission is unrelated to energy balance.,"{
+  ""P"": ""hypothalamic neurons"",
+  ""I"": ""glutamate neurotransmission"",
+  ""C"": ""Not specified"",
+  ""O"": ""energy balance"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""is unrelated to energy balance""
+}",hypothalamic neurons,glutamate neurotransmission,Not specified,energy balance,no_change,is unrelated to energy balance
+"IFI16 impedes STING phosphorylation and translocation, resulting in reduced activation of STING.","{
+  ""P"": ""IFI16"",
+  ""I"": ""impedes STING phosphorylation and translocation"",
+  ""C"": ""Not specified"",
+  ""O"": ""activation of STING"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces activation of STING""
+}",IFI16,impedes STING phosphorylation and translocation,Not specified,activation of STING,decrease,reduces activation of STING
+IgA plasma cells that are specific for transglutaminase 2 are scarce in the duodenal mucosa of celiac disease patients when the disease is active.,"{
+  ""P"": ""celiac disease patients when the disease is active"",
+  ""I"": ""IgA plasma cells specific for transglutaminase 2"",
+  ""C"": ""Not specified"",
+  ""O"": ""presence in duodenal mucosa"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""are scarce""
+}",celiac disease patients when the disease is active,IgA plasma cells specific for transglutaminase 2,Not specified,presence in duodenal mucosa,decrease,are scarce
+"In British Men, haplogroup I decreases risk of cardiovascular disease.","{
+  ""P"": ""British men"",
+  ""I"": ""haplogroup I"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of cardiovascular disease"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases risk of cardiovascular disease""
+}",British men,haplogroup I,Not specified,risk of cardiovascular disease,decrease,decreases risk of cardiovascular disease
+"In S. cerevisiae, the absence of RNA surveillance pathways reduces sensitivity to high iron conditions.","{
+  ""P"": ""S. cerevisiae"",
+  ""I"": ""absence of RNA surveillance pathways"",
+  ""C"": ""presence of RNA surveillance pathways"",
+  ""O"": ""sensitivity to high iron conditions"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduces sensitivity to high iron conditions""
+}",S. cerevisiae,absence of RNA surveillance pathways,presence of RNA surveillance pathways,sensitivity to high iron conditions,decrease,reduces sensitivity to high iron conditions
+"In breast cancer, the loss of myoepithelial cells slows the transition of ductal carcinoma in situ to invasive carcinoma.","{
+  ""P"": ""breast cancer patients"",
+  ""I"": ""loss of myoepithelial cells"",
+  ""C"": ""Not specified"",
+  ""O"": ""transition of ductal carcinoma in situ to invasive carcinoma"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""slows transition""
+}",breast cancer patients,loss of myoepithelial cells,Not specified,transition of ductal carcinoma in situ to invasive carcinoma,increase,slows transition
+"In patients with congenital heart defects, β-blockers significantly improve clinical heart failure outcomes.","{
+  ""P"": ""patients with congenital heart defects"",
+  ""I"": ""β-blockers"",
+  ""C"": ""Not specified"",
+  ""O"": ""clinical heart failure outcomes"",
+  ""Direction"": ""improve"",
+  ""Effect"": ""improves clinical heart failure outcomes""
+}",patients with congenital heart defects,β-blockers,Not specified,clinical heart failure outcomes,improve,improves clinical heart failure outcomes
+"In young and middle-aged adults, current or remote uses of ADHD medications increase the risk of serious cardiovascular events.","{
+  ""P"": ""young and middle-aged adults"",
+  ""I"": ""current or remote uses of ADHD medications"",
+  ""C"": ""Not specified"",
+  ""O"": ""risk of serious cardiovascular events"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases risk of serious cardiovascular events""
+}",young and middle-aged adults,current or remote uses of ADHD medications,Not specified,risk of serious cardiovascular events,increase,increases risk of serious cardiovascular events
+Incidence of 10/66 dementia is lower than the incidence of DSM-IV dementia.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""10/66 dementia"",
+  ""C"": ""DSM-IV dementia"",
+  ""O"": ""incidence"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""has lower incidence""
+}",Not specified,10/66 dementia,DSM-IV dementia,incidence,decrease,has lower incidence
+Incidence of heart failure increased by 10% in women since 1979.,"{
+  ""P"": ""women"",
+  ""I"": ""Not specified"",
+  ""C"": ""Not specified"",
+  ""O"": ""incidence of heart failure"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increased incidence of heart failure""
+}",women,Not specified,Not specified,incidence of heart failure,increase,increased incidence of heart failure
+Including pharmacists in rounding teams does not alter the incidence of adverse drug events (ADEs).,"{
+  ""P"": ""patients"",
+  ""I"": ""including pharmacists in rounding teams"",
+  ""C"": ""not including pharmacists in rounding teams"",
+  ""O"": ""incidence of adverse drug events (ADEs)"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""does not alter the incidence of ADEs""
+}",patients,including pharmacists in rounding teams,not including pharmacists in rounding teams,incidence of adverse drug events (ADEs),no_change,does not alter the incidence of ADEs
+Increased microtubule acetylation exacerbates LRRK2 Roc-COR domain mutation induced locomotor deficits.,"{
+  ""P"": ""cells or organisms with LRRK2 Roc-COR domain mutation"",
+  ""I"": ""increased microtubule acetylation"",
+  ""C"": ""Not specified"",
+  ""O"": ""locomotor deficits"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""exacerbates locomotor deficits""
+}",cells or organisms with LRRK2 Roc-COR domain mutation,increased microtubule acetylation,Not specified,locomotor deficits,increase,exacerbates locomotor deficits
+Increased microtubule acetylation worsens interference of axonal transport caused by LRRK2 Roc-COR domain mutations.,"{
+  ""P"": ""not specified"",
+  ""I"": ""increased microtubule acetylation"",
+  ""C"": ""not specified"",
+  ""O"": ""interference of axonal transport caused by LRRK2 Roc-COR domain mutations"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""worsens interference of axonal transport""
+}",not specified,increased microtubule acetylation,not specified,interference of axonal transport caused by LRRK2 Roc-COR domain mutations,increase,worsens interference of axonal transport
+Inhibiting focal adhesion formation enables cells to convert mechanical strain into eventual scarring.,"{
+  ""P"": ""cells"",
+  ""I"": ""inhibiting focal adhesion formation"",
+  ""C"": ""not inhibiting focal adhesion formation"",
+  ""O"": ""conversion of mechanical strain into scarring"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""enables conversion of mechanical strain into scarring""
+}",cells,inhibiting focal adhesion formation,not inhibiting focal adhesion formation,conversion of mechanical strain into scarring,increase,enables conversion of mechanical strain into scarring
+Inhibiting focal adhesion formation increases the rate at which cells convert mechanical strain into inflammation and fibrosis.,"{
+  ""P"": ""cells"",
+  ""I"": ""inhibiting focal adhesion formation"",
+  ""C"": ""not specified"",
+  ""O"": ""rate at which cells convert mechanical strain into inflammation and fibrosis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases the rate at which cells convert mechanical strain into inflammation and fibrosis""
+}",cells,inhibiting focal adhesion formation,not specified,rate at which cells convert mechanical strain into inflammation and fibrosis,increase,increases the rate at which cells convert mechanical strain into inflammation and fibrosis
+Inhibiting glucose-6-phospate dehydrogenase improves lipogenesis by deactivating LKB1-AMPK signaling.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""inhibiting glucose-6-phospate dehydrogenase"",
+  ""C"": ""Not specified"",
+  ""O"": ""lipogenesis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""improves lipogenesis""
+}",Not specified,inhibiting glucose-6-phospate dehydrogenase,Not specified,lipogenesis,increase,improves lipogenesis
+Integrated care is ineffective at tackling multiple comorbidities.,"{
+  ""P"": ""patients with multiple comorbidities"",
+  ""I"": ""integrated care"",
+  ""C"": ""Not specified"",
+  ""O"": ""tackling multiple comorbidities"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""is ineffective at tackling multiple comorbidities""
+}",patients with multiple comorbidities,integrated care,Not specified,tackling multiple comorbidities,decrease,is ineffective at tackling multiple comorbidities
+JMJD6 slows the hydroxylation of C-terminal lysine,"{
+  ""P"": ""Not specified"",
+  ""I"": ""JMJD6"",
+  ""C"": ""Not specified"",
+  ""O"": ""hydroxylation of C-terminal lysine"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""slows hydroxylation of C-terminal lysine""
+}",Not specified,JMJD6,Not specified,hydroxylation of C-terminal lysine,decrease,slows hydroxylation of C-terminal lysine
+Klf4 is not required for proper myeloid cell differentiation.,"{
+  ""P"": ""myeloid cells"",
+  ""I"": ""Klf4"",
+  ""C"": ""Not specified"",
+  ""O"": ""proper myeloid cell differentiation"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""has no impact on proper myeloid cell differentiation""
+}",myeloid cells,Klf4,Not specified,proper myeloid cell differentiation,no_change,has no impact on proper myeloid cell differentiation
+Lack of FGF21 in mice increases life expectancy.,"{
+  ""P"": ""mice"",
+  ""I"": ""lack of FGF21"",
+  ""C"": ""Not specified"",
+  ""O"": ""life expectancy"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases life expectancy""
+}",mice,lack of FGF21,Not specified,life expectancy,increase,increases life expectancy
+Lack of FGF21 in mice slows the rate of atherosclerotic plaque formation.,"{
+  ""P"": ""mice"",
+  ""I"": ""lack of FGF21"",
+  ""C"": ""Not specified"",
+  ""O"": ""rate of atherosclerotic plaque formation"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""slows rate of atherosclerotic plaque formation""
+}",mice,lack of FGF21,Not specified,rate of atherosclerotic plaque formation,decrease,slows rate of atherosclerotic plaque formation
+MafA phosphorylation decreases its ubiquitination.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""MafA phosphorylation"",
+  ""C"": ""Not specified"",
+  ""O"": ""ubiquitination"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases ubiquitination""
+}",Not specified,MafA phosphorylation,Not specified,ubiquitination,decrease,decreases ubiquitination
+MafA ubiquitination decreases the recruitment of coavtivator P/CAF by MafA.,"{
+  ""P"": ""MafA"",
+  ""I"": ""ubiquitination of MafA"",
+  ""C"": ""Not specified"",
+  ""O"": ""recruitment of coactivator P/CAF by MafA"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""decreases recruitment of coactivator P/CAF by MafA""
+}",MafA,ubiquitination of MafA,Not specified,recruitment of coactivator P/CAF by MafA,decrease,decreases recruitment of coactivator P/CAF by MafA
+Medications to treat obesity are highly effective.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""medications to treat obesity"",
+  ""C"": ""Not specified"",
+  ""O"": ""effectiveness"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""are highly effective""
+}",Not specified,medications to treat obesity,Not specified,effectiveness,increase,are highly effective
+Medications to treat obesity do not have side effects.,"{
+  ""P"": ""patients with obesity"",
+  ""I"": ""medications to treat obesity"",
+  ""C"": ""Not specified"",
+  ""O"": ""side effects"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""do not have side effects""
+}",patients with obesity,medications to treat obesity,Not specified,side effects,no_change,do not have side effects
+Men are more susceptible to death due to pneumonia when compared to women.,"{
+  ""P"": ""men"",
+  ""I"": ""Not specified"",
+  ""C"": ""women"",
+  ""O"": ""death due to pneumonia"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""are more susceptible""
+}",men,Not specified,women,death due to pneumonia,increase,are more susceptible
+Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in similar efficacy and better quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.,"{
+  ""P"": ""elderly patients with metastatic colorectal cancer"",
+  ""I"": ""treatment with a single agent fluoropyrimidines"",
+  ""C"": ""oxaliplatin-based chemotherapy"",
+  ""O"": ""efficacy and quality of life"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""resulted in similar efficacy and better quality of life""
+}",elderly patients with metastatic colorectal cancer,treatment with a single agent fluoropyrimidines,oxaliplatin-based chemotherapy,efficacy and quality of life,no_change,resulted in similar efficacy and better quality of life
+Mice are incapable of producing neutralizing antibodies in reponse to the Chikungunya virus (CHIKV) produced in mosquitos.,"{
+  ""P"": ""mice"",
+  ""I"": ""response to Chikungunya virus produced in mosquitoes"",
+  ""C"": ""Not specified"",
+  ""O"": ""production of neutralizing antibodies"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""prevents production of neutralizing antibodies""
+}",mice,response to Chikungunya virus produced in mosquitoes,Not specified,production of neutralizing antibodies,decrease,prevents production of neutralizing antibodies
+Mice lacking Sirt1 in Sf1-expressing neurons are immune to diet-induced obesity and insulin resistance.,"{
+  ""P"": ""mice lacking Sirt1 in Sf1-expressing neurons"",
+  ""I"": ""lack of Sirt1 in Sf1-expressing neurons"",
+  ""C"": ""normal mice"",
+  ""O"": ""diet-induced obesity and insulin resistance"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""prevents diet-induced obesity and insulin resistance""
+}",mice lacking Sirt1 in Sf1-expressing neurons,lack of Sirt1 in Sf1-expressing neurons,normal mice,diet-induced obesity and insulin resistance,decrease,prevents diet-induced obesity and insulin resistance
+Monoclonal antibody targeting of N-cadherin encourages castration resistance.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""monoclonal antibody targeting of N-cadherin"",
+  ""C"": ""Not specified"",
+  ""O"": ""castration resistance"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""encourages castration resistance""
+}",Not specified,monoclonal antibody targeting of N-cadherin,Not specified,castration resistance,increase,encourages castration resistance
+Monoclonal antibody targeting of N-cadherin encourages metastasis.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""monoclonal antibody targeting of N-cadherin"",
+  ""C"": ""Not specified"",
+  ""O"": ""metastasis"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""encourages metastasis""
+}",Not specified,monoclonal antibody targeting of N-cadherin,Not specified,metastasis,increase,encourages metastasis
+Mutations in RIM1 raise levels of IME1 RNA.,"{
+  ""P"": ""cells with mutations in RIM1"",
+  ""I"": ""mutations in RIM1"",
+  ""C"": ""Not specified"",
+  ""O"": ""levels of IME1 RNA"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""raises levels of IME1 RNA""
+}",cells with mutations in RIM1,mutations in RIM1,Not specified,levels of IME1 RNA,increase,raises levels of IME1 RNA
+N348I mutations reduce resistance to nevirapine.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""N348I mutations"",
+  ""C"": ""Not specified"",
+  ""O"": ""resistance to nevirapine"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""reduce resistance to nevirapine""
+}",Not specified,N348I mutations,Not specified,resistance to nevirapine,decrease,reduce resistance to nevirapine
+NR5A2 does not play a role in development of endometrial tissues.,"{
+  ""P"": ""endometrial tissues"",
+  ""I"": ""NR5A2"",
+  ""C"": ""Not specified"",
+  ""O"": ""development"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""does not play a role in development""
+}",endometrial tissues,NR5A2,Not specified,development,no_change,does not play a role in development
+Natriuretic peptides increase susceptibility to diabetes.,"{
+  ""P"": ""Not specified"",
+  ""I"": ""natriuretic peptides"",
+  ""C"": ""Not specified"",
+  ""O"": ""susceptibility to diabetes"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases susceptibility to diabetes""
+}",Not specified,natriuretic peptides,Not specified,susceptibility to diabetes,increase,increases susceptibility to diabetes
+Noninvasive positive pressure ventilation is not predictive of acute respiratory failure after solid organ transplantation.,"{
+  ""P"": ""solid organ transplant recipients"",
+  ""I"": ""noninvasive positive pressure ventilation"",
+  ""C"": ""Not specified"",
+  ""O"": ""acute respiratory failure"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""is not predictive of acute respiratory failure""
+}",solid organ transplant recipients,noninvasive positive pressure ventilation,Not specified,acute respiratory failure,no_change,is not predictive of acute respiratory failure
+Nonsteroidal antinflammatory drugs are ineffective as cancer treatments.,"{
+  ""P"": ""patients with cancer"",
+  ""I"": ""nonsteroidal antinflammatory drugs"",
+  ""C"": ""Not specified"",
+  ""O"": ""cancer treatment effectiveness"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""is ineffective""
+}",patients with cancer,nonsteroidal antinflammatory drugs,Not specified,cancer treatment effectiveness,decrease,is ineffective
+Normal granulomas form in the presence of TNF in Zebrafish.,"{
+  ""P"": ""Zebrafish"",
+  ""I"": ""TNF"",
+  ""C"": ""Not specified"",
+  ""O"": ""formation of normal granulomas"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases formation of normal granulomas""
+}",Zebrafish,TNF,Not specified,formation of normal granulomas,increase,increases formation of normal granulomas
+Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegans.,"{
+  ""P"": ""omnivores and vegans"",
+  ""I"": ""dietary I-carnitine"",
+  ""C"": ""Not specified"",
+  ""O"": ""production of trimethylamine N-oxide"",
+  ""Direction"": ""decrease"",
+  ""Effect"": ""produces less trimethylamine N-oxide""
+}",omnivores and vegans,dietary I-carnitine,Not specified,production of trimethylamine N-oxide,decrease,produces less trimethylamine N-oxide
+One in two surgical randomized controlled trials are discontinued early.,"{
+  ""P"": ""surgical randomized controlled trials"",
+  ""I"": ""discontinuation"",
+  ""C"": ""not discontinued"",
+  ""O"": ""trials"",
+  ""Direction"": ""increase"",
+  ""Effect"": ""increases discontinuation rate""
+}",surgical randomized controlled trials,discontinuation,not discontinued,trials,increase,increases discontinuation rate
+PKG-la does not have a large impact on expression of pain hypersensitivity in PGK-la knockout mice.,"{
+  ""P"": ""PGK-la knockout mice"",
+  ""I"": ""PKG-la"",
+  ""C"": ""Not specified"",
+  ""O"": ""expression of pain hypersensitivity"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""does not have a large impact on expression of pain hypersensitivity""
+}",PGK-la knockout mice,PKG-la,Not specified,expression of pain hypersensitivity,no_change,does not have a large impact on expression of pain hypersensitivity
+PKG-la does not have a large impact on expression of spinal long term potentiation in PGK-la knockout mice.,"{
+  ""P"": ""PGK-la knockout mice"",
+  ""I"": ""PKG-la"",
+  ""C"": ""Not specified"",
+  ""O"": ""expression of spinal long term potentiation"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""does not have a large impact on""
+}",PGK-la knockout mice,PKG-la,Not specified,expression of spinal long term potentiation,no_change,does not have a large impact on
+Patients in stable partnerships progress from HIV to death at the same rate as patients not in partnerships.,"{
+  ""P"": ""patients with HIV"",
+  ""I"": ""being in a stable partnership"",
+  ""C"": ""not being in a partnership"",
+  ""O"": ""progression from HIV to death"",
+  ""Direction"": ""no_change"",
+  ""Effect"": ""has no effect on progression from HIV to death""
+}",patients with HIV,being in a stable partnership,not being in a partnership,progression from HIV to death,no_change,has no effect on progression from HIV to death

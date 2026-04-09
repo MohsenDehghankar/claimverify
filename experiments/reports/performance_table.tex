@@ -1,0 +1,50 @@
+\begin{table}[htbp]
+\centering
+\caption{Performance Comparison of Models and Methods}
+\label{tab:performance}
+\begin{tabular}{llccc}
+\hline
+\textbf{Model} & \textbf{Method} & \textbf{Accuracy} & \textbf{FPR} & \textbf{FNR} \\
+\hline
+deepseek-r1:32b & Judge-Filtered RAG (Llama3.1) & 0.817 & 0.190 & 0.173 \\
+deepseek-r1:32b & Judge-Filtered RAG (Deepseek R1) & 0.779 & 0.211 & 0.233 \\
+deepseek-r1:32b & Zero Shot & 0.735 & 0.390 & 0.140 \\
+deepseek-r1:32b & Structured Claim Rag & 0.730 & 0.302 & 0.231 \\
+deepseek-r1:32b & Chain-of-Thought & 0.660 & 0.600 & 0.080 \\
+deepseek-r1:32b & RAG & 0.655 & 0.260 & 0.430 \\
+deepseek-r1:32b & Reranked RAG & 0.640 & 0.210 & 0.510 \\
+llama3.1:70b & Judge-Filtered RAG (Deepseek R1) & 0.832 & 0.155 & 0.183 \\
+llama3.1:70b & Judge-Filtered RAG (Llama3.1) & 0.817 & 0.175 & 0.192 \\
+llama3.1:70b & Structured Claim Rag & 0.730 & 0.365 & 0.154 \\
+llama3.1:70b & Zero Shot & 0.695 & 0.550 & 0.060 \\
+llama3.1:70b & RAG & 0.673 & 0.303 & 0.350 \\
+llama3.1:70b & Reranked RAG & 0.665 & 0.200 & 0.470 \\
+llama3.1:70b & Chain-of-Thought & 0.653 & 0.677 & 0.020 \\
+llama3.1:8b & Judge-Filtered RAG (Llama3.1) & 0.614 & 0.629 & 0.096 \\
+llama3.1:8b & Reranked RAG & 0.613 & 0.606 & 0.170 \\
+llama3.1:8b & Zero Shot & 0.580 & 0.770 & 0.070 \\
+llama3.1:8b & Judge-Filtered RAG (Deepseek R1) & 0.569 & 0.704 & 0.102 \\
+llama3.1:8b & Chain-of-Thought & 0.545 & 0.867 & 0.050 \\
+llama3.1:8b & RAG & 0.533 & 0.740 & 0.192 \\
+mistral:7b & Judge-Filtered RAG (Llama3.1) & 0.687 & 0.413 & 0.192 \\
+mistral:7b & RAG & 0.670 & 0.316 & 0.343 \\
+mistral:7b & Judge-Filtered RAG (Deepseek R1) & 0.664 & 0.479 & 0.167 \\
+mistral:7b & Zero Shot & 0.660 & 0.590 & 0.090 \\
+mistral:7b & Reranked RAG & 0.648 & 0.388 & 0.316 \\
+mistral:7b & Chain-of-Thought & 0.615 & 0.690 & 0.063 \\
+qwen3:30b & Judge-Filtered RAG (Deepseek R1) & 0.779 & 0.113 & 0.350 \\
+qwen3:30b & Zero Shot & 0.745 & 0.210 & 0.300 \\
+qwen3:30b & Judge-Filtered RAG (Llama3.1) & 0.739 & 0.222 & 0.308 \\
+qwen3:30b & Chain-of-Thought & 0.715 & 0.210 & 0.360 \\
+qwen3:30b & Structured Claim Rag & 0.704 & 0.238 & 0.365 \\
+qwen3:30b & Reranked RAG & 0.655 & 0.120 & 0.570 \\
+qwen3:30b & RAG & 0.628 & 0.263 & 0.480 \\
+qwen3:8b & Judge-Filtered RAG (Deepseek R1) & 0.809 & 0.183 & 0.200 \\
+qwen3:8b & Judge-Filtered RAG (Llama3.1) & 0.791 & 0.206 & 0.212 \\
+qwen3:8b & Zero Shot & 0.750 & 0.270 & 0.230 \\
+qwen3:8b & Chain-of-Thought & 0.705 & 0.400 & 0.190 \\
+qwen3:8b & RAG & 0.705 & 0.370 & 0.220 \\
+qwen3:8b & Reranked RAG & 0.700 & 0.290 & 0.310 \\
+\hline
+\end{tabular}
+\end{table}
